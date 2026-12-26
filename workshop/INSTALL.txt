@@ -1,0 +1,5 @@
+Install Airships Mod Loader (AML) 0.1.7 first. Requires Airships: Conquer the Skies 1.2.15.3 on Steam for Windows.
+
+Subscribe, start Airships, wait for Steam to sync and quit the game. Open %APPDATA%\AirshipsGame\steam\mods and search its subfolders for Install-Raid.cmd. Run it beside Raid-0.1.4-windows.zip. Choose Install or Update / Reinstall, then launch the game through AML.
+
+For manual setup, extract the entire ZIP and run Raid.cmd.
