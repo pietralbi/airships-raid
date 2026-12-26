@@ -1,39 +1,42 @@
-Take the loot and leave the town in enemy hands. Raid adds an immediate payout to the victory panel after you defeat an enemy town or city in the single-player campaign.
+Take the loot and leave the town in enemy hands. Raid adds an instant payout to the victory panel in the single-player campaign.
 
 [b]Subscribing downloads the installer. Run setup once to install or update.[/b]
 
 [h2]How to raid[/h2]
-Scroll down to [b]Raid[/b] below Pillaging. The panel shows how much you’ll collect, how much devastation you’ll add and how long the unrest will last. If reputation is enabled, you’ll also see the cost to your standing.
+Win a town or city battle as the sole attacking empire with at least one surviving ship. Scroll down to [b]Raid[/b] below Pillaging. The defender keeps the settlement, even if it's their last one. There's no takeover delay.
+Raid is unavailable in multiplayer, interception battles and when retaking a settlement that originally belonged to your empire.
 
-Choose Raid to collect the money immediately. The defender keeps the settlement. In version 0.1.4 your troops stay to resupply, and you can order them to move on.
+[h2]How much loot do you get?[/h2]
+[b]Loot = 12 x monthly income x (5 - existing devastation) / 5[/b], rounded down.
+Use the town's adjusted monthly income before devastation and temporary takeover effects. Each point of devastation cuts the original payout by 20%.
 
-[h2]How much can you take?[/h2]
 [list]
-[*]An intact settlement pays up to 12 months of income.
-[*]Each point of existing devastation cuts the payout by 20% of the original amount.
-[*]A raid adds two points of devastation, up to a maximum of five. At five, there’s nothing left to plunder.
+[*]Stormness earns $15 a month. Three points of devastation cut the $180 payout by $108, leaving [b]$72[/b].
+[*]At $20 a month, three raids on an intact town with no recovery pay [b]$240, $144 and $48[/b].
 [/list]
-In the screenshot, Stormness would pay $180 intact. Three points of devastation cut that by $108, leaving [b]$72[/b] to collect. The raid brings devastation to five and causes 30 unrest for five months.
+Each raid adds two devastation, up to five. At five you can still raid for $0 and incur the other effects.
 
-[h2]When does Raid appear?[/h2]
-You must be the sole attacking empire and have surviving forces at the settlement. Raid is unavailable in multiplayer, interception battles and when retaking your own former territory.
+[h2]After the raid[/h2]
+[list]
+[*][b]Reputation[/b] costs up to two points if enabled. It can't drop below zero from a raid.
+[*][b]Unrest[/b] depends on the defender's bonuses. Stormness gets 30 unrest for five months. Another raid resets the Recent Raid timer.
+[*][b]Fleets[/b] stay to resupply without starting another siege. Friendly fleets there can share this protection. It lasts through saves and ends when the fleet moves away.
+[*][b]Heroes[/b] get the same event as Pillaging. Check the stat changes in the panel before choosing Raid.
+[/list]
 
-[h2]Requirements[/h2]
-[b]Install Airships Mod Loader (AML) 0.1.7 or a newer 0.1.x release first. Raid does not include AML.[/b]
-[url=https://github.com/pietralbi/AirshipsModLoader/releases/latest]Download AML[/url]
-Airships: Conquer the Skies 1.2.15.3 on Steam for Windows and permission to modify the game folder. No separate Java installation is required. Airships includes Java 8. No JDK or Python needed.
-
-[h2]Workshop setup[/h2]
-Subscribe, launch Airships, wait for sync and quit the game. Press Win + R and open %APPDATA%\AirshipsGame\steam\mods. Search all subfolders for Install-Raid.cmd and double-click it beside Raid-0.1.4-windows.zip.
-If AML is missing, choose Get Airships Mod Loader. Extract the AML Windows ZIP, run AML.cmd, complete setup and return to Check again. Choose Install or Update / Reinstall. Disabled mods stay disabled. Use Launch game in AML 0.1.7 or Play in Steam. Start a single-player campaign.
-
-[h2]Manual ZIP fallback[/h2]
-Extract the entire Raid-0.1.4-windows.zip to a writable folder and run Raid.cmd.
-
-[h2]Troubleshooting[/h2]
-If Raid is missing after an eligible victory, check that Raid is enabled in AML. Look in AML/logs/aml-0.log for skipped patches. Try launching with Raid alone to check for conflicts with other campaign mods.
-
+[h2]Requirements[/h2]
+[b]Install Airships Mod Loader (AML) 0.1.7 or a newer 0.1.x release first. Raid does not include AML.[/b]
+[url=https://github.com/pietralbi/AirshipsModLoader/releases/latest]Download AML[/url]
+Airships: Conquer the Skies 1.2.15.3 on Steam for Windows and permission to modify the game folder. No separate Java installation is required. Airships includes Java 8. No JDK or Python needed.
+
+[h2]Workshop setup[/h2]
+Subscribe, launch Airships, wait for sync and quit the game. Press Win + R and open %APPDATA%\AirshipsGame\steam\mods. Search all subfolders for Install-Raid.cmd and double-click it beside Raid-0.1.4-windows.zip.
+If AML is missing, choose Get Airships Mod Loader. Extract the AML Windows ZIP, run AML.cmd, complete setup and return to Check again. Choose Install or Update / Reinstall. Disabled mods stay disabled. Use Launch game in AML 0.1.7 or Play in Steam. Start a single-player campaign.
+
+[h2]Manual ZIP fallback[/h2]
+Extract the entire Raid-0.1.4-windows.zip to a writable folder and run Raid.cmd.
+
 [h2]Management and removal[/h2]
 Close Airships and run AML.cmd beside Airships.exe. Select Raid to disable or remove it. Unsubscribing alone leaves the installed mod active.
 
-[url=https://github.com/pietralbi/airships-raid/releases/tag/v0.1.4]GitHub release and downloads[/url]
+[url=https://github.com/pietralbi/airships-raid/releases/tag/v0.1.4]GitHub release and downloads[/url]
