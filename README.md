@@ -4,6 +4,8 @@ Win a battle against an enemy town or city in the single-player campaign and cho
 
 An intact settlement pays up to a year of income. Each point of existing devastation cuts the payout by 20%. A raid adds two devastation, up to five, and causes temporary unrest. Check the panel for the payout and reputation cost before deciding.
 
+![Raid at Stormness showing an immediate payout of $72](stormness.png)
+
 ## Installation
 
 Install Airships Mod Loader (AML) 0.1.7 first. Requires Airships: Conquer the Skies 1.2.15.3 on Steam for Windows.
