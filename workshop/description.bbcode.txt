@@ -18,25 +18,24 @@ Each raid adds two devastation, up to five. At five you can still raid for $0 an
 
 [h2]After the raid[/h2]
 [list]
-[*][b]Reputation[/b] costs up to two points if enabled. It can't drop below zero from a raid.
+[*][b]Reputation[/b] costs up to two points if enabled. A raid can't lower it below zero.
 [*][b]Unrest[/b] depends on the defender's bonuses. Stormness gets 30 unrest for five months. Another raid resets the Recent Raid timer.
 [*][b]Fleets[/b] stay to resupply without starting another siege. Friendly fleets there can share this protection. It lasts through saves and ends when the fleet moves away.
 [*][b]Heroes[/b] get the same event as Pillaging. Check the stat changes in the panel before choosing Raid.
 [/list]
 
-[h2]Requirements[/h2]
-[b]Install Airships Mod Loader (AML) 0.1.7 or a newer 0.1.x release first. Raid does not include AML.[/b]
-[url=https://github.com/pietralbi/AirshipsModLoader/releases/latest]Download AML[/url]
-Airships: Conquer the Skies 1.2.15.3 on Steam for Windows and permission to modify the game folder. No separate Java installation is required. Airships includes Java 8. No JDK or Python needed.
-
-[h2]Workshop setup[/h2]
-Subscribe, launch Airships, wait for sync and quit the game. Press Win + R and open %APPDATA%\AirshipsGame\steam\mods. Search all subfolders for Install-Raid.cmd and double-click it beside Raid-0.1.4-windows.zip.
-If AML is missing, choose Get Airships Mod Loader. Extract the AML Windows ZIP, run AML.cmd, complete setup and return to Check again. Choose Install or Update / Reinstall. Disabled mods stay disabled. Use Launch game in AML 0.1.7 or Play in Steam. Start a single-player campaign.
-
-[h2]Manual ZIP fallback[/h2]
-Extract the entire Raid-0.1.4-windows.zip to a writable folder and run Raid.cmd.
-
+[h2]Requirements[/h2]
+[b]Install Airships Mod Loader (AML) 0.1.7 or a newer 0.1.x release first. Raid does not include AML.[/b]
+[url=https://github.com/pietralbi/AirshipsModLoader/releases/latest]Download AML[/url]
+Airships: Conquer the Skies 1.2.15.3 on Steam for Windows and permission to modify the game folder. No separate Java installation is required. Airships includes Java 8. No JDK or Python needed.
+
+[h2]Workshop setup[/h2]
+Subscribe, launch Airships, wait for sync and quit the game. Press Win + R and open %APPDATA%\AirshipsGame\steam\mods. Search all subfolders for Install-Raid.cmd and double-click it beside Raid-0.1.4-windows.zip.
+If AML is missing, choose Get Airships Mod Loader. Extract the AML Windows ZIP, run AML.cmd, complete setup and return to Check again. Choose Install or Update / Reinstall. Disabled mods stay disabled. Use Launch game in AML 0.1.7 or Play in Steam. Start a single-player campaign.
+
+[h2]Manual ZIP fallback[/h2]
+Extract the entire Raid-0.1.4-windows.zip to a writable folder and run Raid.cmd.
+
 [h2]Management and removal[/h2]
 Close Airships and run AML.cmd beside Airships.exe. Select Raid to disable or remove it. Unsubscribing alone leaves the installed mod active.
-
-[url=https://github.com/pietralbi/airships-raid/releases/tag/v0.1.4]GitHub release and downloads[/url]
+[url=https://github.com/pietralbi/airships-raid/releases/tag/v0.1.4]GitHub release and downloads[/url]
